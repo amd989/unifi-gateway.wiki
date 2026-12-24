@@ -2,7 +2,7 @@ RouterOS can't run the daemon itself, so `platform = routeros` runs it on anothe
 everything from the router's REST API (RouterOS 7.1+). The router keeps doing all routing: the collector only reads,
 and controller-pushed config is recorded, never applied to the router.
 
-This needs a release newer than 0.6.0.
+This needs version 0.7.0 or newer.
 
 ## 1. Create a read-only user
 
