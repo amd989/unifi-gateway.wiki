@@ -5,6 +5,7 @@
 - [Getting Started](Getting-Started)
 - [Docker](Docker)
 - [OPNsense with Docker](OPNsense-with-Docker)
+- [MikroTik RouterOS](MikroTik-RouterOS)
 
 **Features**
 - [OPNsense Networks, VPN and Traffic](OPNsense-Networks-VPN-and-Traffic)

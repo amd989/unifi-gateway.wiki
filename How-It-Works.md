@@ -43,7 +43,8 @@ The config arrives as `setparam` → `system_cfg`, a JSON string `{"udapi": {...
 it again.
 
 Tested against self-hosted UniFi Network 10.1.89 and 10.6.109. It has also been used on UniFi OS Server with 10.6.109,
-where a [duplicate WAN network](Duplicate-WAN-Network) had to be removed. Network 11 is untested.
+where a [duplicate WAN network](Duplicate-WAN-Network) had to be removed. On Network 11,
+only the RouterOS collector has been used (11.1).
 
 ## Architecture
 

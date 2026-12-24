@@ -4,6 +4,7 @@ New here? Pick how you want to run it:
 
 - **On the router:** [install a package](Installation), then follow [Getting Started](Getting-Started). There's also a [Docker](Docker) setup for Linux routers.
 - **On another machine, reading OPNsense over its API:** follow [OPNsense with Docker](OPNsense-with-Docker). Nothing is installed on the router.
+- **With a MikroTik router:** follow [MikroTik RouterOS](MikroTik-RouterOS). The emulator runs on another machine.
 
 ## Setup
 
@@ -13,6 +14,7 @@ New here? Pick how you want to run it:
 | [Getting Started](Getting-Started) | Configure, adopt and run on the router; notes per platform; speed tests |
 | [Docker](Docker) | Container on the router itself |
 | [OPNsense with Docker](OPNsense-with-Docker) | Container on another machine, step by step |
+| [MikroTik RouterOS](MikroTik-RouterOS) | Read a MikroTik router over its REST API from another machine |
 
 ## Features
 

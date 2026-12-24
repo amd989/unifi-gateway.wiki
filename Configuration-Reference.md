@@ -37,7 +37,7 @@
 | `ping_target` | `ping.ubnt.com` | Host for latency measurement |
 | `isp_name` | *(none)* | ISP shown for the WAN in UniFi (Gateway Lite only). It's only a label: nothing is looked up online |
 | `speedtest_file` | `./speedtest.json` | Path to speedtest results JSON |
-| `platform` | `auto` | Collector: `auto`, `linux`, `openwrt`, `opnsense`, `opnsense-api` (remote, see [OPNsense with Docker](OPNsense-with-Docker)), `pfsense`, `freebsd`. Also sent as the platform string in discovery broadcasts |
+| `platform` | `auto` | Collector: `auto`, `linux`, `openwrt`, `opnsense`, `opnsense-api` (remote, see [OPNsense with Docker](OPNsense-with-Docker)), `routeros` (remote, see [MikroTik RouterOS](MikroTik-RouterOS)), `pfsense`, `freebsd`. Also sent as the platform string in discovery broadcasts |
 | `extra_inform` | *(none)* | JSON object merged into every complete inform last (testing/overrides). An invalid value is logged and ignored |
 
 ### `[openwrt]`
@@ -47,6 +47,10 @@ DHCP from the controller, optional and off by default: see [OpenWrt DHCP Sync](O
 ### `[opnsense]`
 
 Reading OPNsense over its API: see [OPNsense API Reference](OPNsense-API-Reference#options).
+
+### `[routeros]`
+
+Reading a MikroTik router over its API: see [MikroTik RouterOS](MikroTik-RouterOS#3-configure).
 
 ### `[provisioned]`
 
