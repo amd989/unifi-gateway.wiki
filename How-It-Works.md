@@ -52,7 +52,7 @@ only the RouterOS collector has been used (11.1).
 |---|---|
 | `unifi_gateway.py` | Entry point, inform loop, controller response handling, adoption |
 | `unifi_protocol.py` | TNBU binary protocol: AES-CBC/GCM encryption, zlib/snappy compression, JSON payload construction |
-| `collectors/` | Data collection: one collector per platform (Linux, OpenWrt, FreeBSD, OPNsense, pfSense) on a shared psutil base, and `opnsense-api`, which reads OPNsense over its REST API from another host |
+| `collectors/` | Data collection: one collector per platform (Linux, OpenWrt, FreeBSD, OPNsense, pfSense) on a shared psutil base, plus `opnsense-api` and `routeros`, which read OPNsense and MikroTik routers over their REST APIs from another host |
 | `provisioners/` | Applies controller settings to the router: the optional [OpenWrt DHCP sync](OpenWrt-DHCP-Sync) |
 | `datacollector.py` | Compatibility wrapper around `collectors/` |
 | `tools.py` | Helper functions for building `if_table` and `network_table` structures |
